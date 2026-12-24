@@ -249,14 +249,14 @@ if (typeof window.saveAppUserData !== 'function') window.saveAppUserData = async
     const box = document.getElementById('conv-profiles-list');
     if (!box) return;
     if (!savedProfiles.length) {
-      box.innerHTML = '<div class="text-xs text-mistral-stone py-2 text-center">Henüz kayıtlı profil yok.</div>';
+      window.vibeSetHTML(box, '<div class="text-xs text-mistral-stone py-2 text-center">Henüz kayıtlı profil yok.</div>');
       return;
     }
-    box.innerHTML = savedProfiles.map((p) =>
+    window.vibeSetHTML(box, savedProfiles.map((p) =>
       '<div class="flex items-center justify-between p-2.5 rounded-xl bg-mistral-cream-light border border-mistral-hairline text-xs">' +
       '<button type="button" data-vibe-onclick="applyConvProfile|s:' + btoa(unescape(encodeURIComponent(String(escapeHtml(p.src))))) + '|s:' + btoa(unescape(encodeURIComponent(String(escapeHtml(p.dst))))) + '" class="font-semibold text-mistral-ink hover:text-mistral-orange cursor-pointer">' + escapeHtml(p.label) + '</button>' +
       '</div>'
-    ).join('');
+    ).join(''));
   }
 
   window.switchConvTab = switchConvTab;
