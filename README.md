@@ -4,6 +4,7 @@ Görsel (PNG, WEBP, JPG) ve yapısal veri (JSON, CSV, XML, Markdown) dosyaları 
 
 - **Canlı Demo (GitHub Pages):** https://melihkarasu.github.io/dosya-donusturucu/
 - **Ana Proje (Monorepo):** [melihkarasu/VibeCodedApps](https://github.com/melihkarasu/VibeCodedApps)
+- **API Source:** İstemci taraflı Canvas/veri dönüştürücü + CleverUtils API (cleverutils.com)
 
 ## Mimari & Gizlilik Özellikleri
 - **Sıfır Backend (Zero-Backend):** Tamamen tarayıcı üzerinde çalışır; kullanıcı verileri VibeRuntime üzerinden yalnızca localStorage içinde saklanır.
